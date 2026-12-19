@@ -1,0 +1,13 @@
+.env
+*.env
+node_modules/
+.hyperframes/
+.agents/
+.hyperframes/
+output/work-*/
+output/hofar_render.mp4
+# raw 4K Pixabay downloads (re-fetch with src/pixabay_fetch.py; the 9:16 cuts used are in assets/prep/)
+assets/footage/*.mp4
+.claude/
+.transcode-cache/
+skills-lock.json

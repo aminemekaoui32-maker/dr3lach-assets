@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ar" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>شكون كيخلص الحفاري؟</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Lalezar";src:url(assets/fonts/lalezar-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:"Lalezar";src:url(assets/fonts/lalezar-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F;}
+@font-face{font-family:"Tajawal";font-weight:800;src:url(assets/fonts/tajawal-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:"Tajawal";font-weight:800;src:url(assets/fonts/tajawal-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF;}
+@font-face{font-family:"Tajawal";font-weight:900;src:url(assets/fonts/tajawal-arabic-900-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:"Tajawal";font-weight:900;src:url(assets/fonts/tajawal-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF;}
+@font-face{font-family:"Alexandria";font-weight:900;src:url(assets/fonts/alexandria-arabic-900-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:"Alexandria";font-weight:900;src:url(assets/fonts/alexandria-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+body{font-family:"Tajawal",sans-serif}
+.clip{position:absolute;inset:0;width:1080px;height:1920px}
+.shot{overflow:hidden;background:#000}
+.vshot{z-index:1}
+.media{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 50%;display:block}
+.ovl{pointer-events:none;z-index:20}
+.y{color:#F5B700}
+.title-in{position:absolute;left:0;right:0;top:560px;padding:0 90px;text-align:center;direction:rtl;font-family:"Lalezar";font-size:132px;line-height:1.15;color:#FFFFFF;text-shadow:0 10px 0 rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.6);-webkit-text-stroke:10px #111;paint-order:stroke fill}
+.lt-box{position:absolute;right:0;top:300px;direction:rtl;display:flex;align-items:center;gap:22px;background:#C1272D;color:#fff;font-family:"Alexandria";font-weight:900;font-size:54px;padding:22px 60px 26px 44px;border-radius:0 0 0 0;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.lt-bar{display:inline-block;width:12px;height:56px;background:#F5B700}
+.place{position:absolute;right:130px;top:300px;direction:rtl;display:flex;align-items:center;gap:16px;background:rgba(17,17,17,.82);color:#fff;font-family:"Alexandria";font-weight:900;font-size:50px;padding:16px 34px 20px;border-radius:16px;border-right:10px solid #F5B700}
+.pin{width:22px;height:22px;border-radius:50%;background:#F5B700;box-shadow:0 0 0 6px rgba(245,183,0,.3)}
+.cards{position:absolute;left:90px;right:90px;top:640px;display:flex;flex-direction:column;gap:30px;direction:rtl}
+.card{display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.96);border-radius:24px;padding:22px 26px;box-shadow:0 16px 40px rgba(0,0,0,.45);font-family:"Tajawal";font-weight:900;font-size:44px;color:#111}
+.card .k{color:#fff;border-radius:16px;padding:8px 20px 12px;font-size:40px;white-space:nowrap}
+.card .arr{color:#F5B700;font-size:56px;-webkit-text-stroke:2px #111}
+.card .v{white-space:nowrap}
+.cnt-wrap{position:absolute;left:0;right:0;top:760px;text-align:center;direction:rtl}
+.cnt{font-family:"Alexandria";font-weight:900;font-size:190px;line-height:1;color:#F5B700;direction:ltr;-webkit-text-stroke:12px #111;paint-order:stroke fill;text-shadow:0 14px 0 rgba(0,0,0,.5)}
+.cnt-u{font-family:"Alexandria";font-weight:900;font-size:96px;color:#fff;-webkit-text-stroke:9px #111;paint-order:stroke fill;margin-top:6px}
+.sub{z-index:30;pointer-events:none}
+.sub-in{position:absolute;left:130px;right:130px;bottom:690px;text-align:center;direction:rtl;font-family:"Tajawal";font-weight:800;font-size:80px;line-height:1.22;color:#FFFFFF;-webkit-text-stroke:13px #000;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.6)}
+.sub-in .b{background:rgba(0,0,0,.62);padding:2px 22px 10px;border-radius:20px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#logo{z-index:40;pointer-events:none}
+.logo-in{position:absolute;right:44px;top:44px;width:150px;height:150px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.logo-in svg{width:100%;height:100%;display:block}
+#grad{position:absolute;inset:0;z-index:10;pointer-events:none;background:linear-gradient(to bottom,rgba(0,0,0,.35) 0,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 52%,rgba(0,0,0,.45) 72%,rgba(0,0,0,.2) 100%)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="57.66" data-width="1080" data-height="1920">
+<video id="shot00" class="clip media vshot" src="assets/prep/v-pothole-a.mp4" data-start="0.0" data-duration="1.71" data-media-start="0" data-track-index="1" muted playsinline></video>
+<div id="shot01" class="clip shot" data-start="1.71" data-duration="2.24" data-track-index="1"><img id="shot01i" class="media" src="assets/prep/17-hole1.jpg" alt=""></div>
+<video id="shot02" class="clip media vshot" src="assets/prep/v-stade-a.mp4" data-start="3.95" data-duration="1.71" data-media-start="0" data-track-index="1" muted playsinline></video>
+<video id="shot03" class="clip media vshot" src="assets/prep/v-stade-b.mp4" data-start="5.66" data-duration="1.33" data-media-start="0" data-track-index="1" muted playsinline></video>
+<video id="shot04" class="clip media vshot" src="assets/prep/v-trucks.mp4" data-start="6.99" data-duration="2.19" data-media-start="0" data-track-index="1" muted playsinline></video>
+<video id="shot05" class="clip media vshot" src="assets/prep/v-stade-c.mp4" data-start="9.18" data-duration="1.76" data-media-start="0" data-track-index="1" muted playsinline></video>
+<div id="shot06" class="clip shot" data-start="10.94" data-duration="1.35" data-track-index="1"><img id="shot06i" class="media" src="assets/prep/18-hole2.jpg" alt=""></div>
+<div id="shot07" class="clip shot" data-start="12.29" data-duration="1.98" data-track-index="1"><img id="shot07i" class="media" src="assets/prep/16-commune.jpg" alt=""></div>
+<div id="shot08" class="clip shot" data-start="14.27" data-duration="1.666" data-track-index="1"><img id="shot08i" class="media" src="assets/prep/01-driver.jpg" alt=""></div>
+<div id="shot09" class="clip shot" data-start="15.936" data-duration="1.086" data-track-index="1"><img id="shot09i" class="media" src="assets/prep/20-wheel.jpg" alt=""></div>
+<div id="shot10" class="clip shot" data-start="17.022" data-duration="2.008" data-track-index="1"><img id="shot10i" class="media" src="assets/prep/07-garage1.jpg" alt=""></div>
+<video id="shot11" class="clip media vshot" src="assets/prep/v-pothole-b.mp4" data-start="19.03" data-duration="1.96" data-media-start="0" data-track-index="1" muted playsinline></video>
+<div id="shot12" class="clip shot" data-start="20.99" data-duration="1.96" data-track-index="1"><img id="shot12i" class="media" src="assets/prep/16-commune.jpg" alt=""></div>
+<div id="shot13" class="clip shot" data-start="22.95" data-duration="2.44" data-track-index="1"><img id="shot13i" class="media" src="assets/prep/10-radar.jpg" alt=""></div>
+<div id="shot14" class="clip shot" data-start="25.39" data-duration="2.44" data-track-index="1"><img id="shot14i" class="media" src="assets/prep/15-peage.jpg" alt=""></div>
+<div id="shot15" class="clip shot" data-start="27.83" data-duration="1.68" data-track-index="1"><img id="shot15i" class="media" src="assets/prep/12-phone.jpg" alt=""></div>
+<div id="shot16" class="clip shot" data-start="29.51" data-duration="3.88" data-track-index="1"><img id="shot16i" class="media" src="assets/prep/11-constat.jpg" alt=""></div>
+<div id="shot17" class="clip shot" data-start="33.39" data-duration="1.55" data-track-index="1"><img id="shot17i" class="media" src="assets/prep/09-devis.jpg" alt=""></div>
+<div id="shot18" class="clip shot" data-start="34.94" data-duration="2.23" data-track-index="1"><img id="shot18i" class="media" src="assets/prep/08-garage2.jpg" alt=""></div>
+<div id="shot19" class="clip shot" data-start="37.17" data-duration="2.255" data-track-index="1"><img id="shot19i" class="media" src="assets/prep/05-lawyer.jpg" alt=""></div>
+<div id="shot20" class="clip shot" data-start="39.425" data-duration="1.115" data-track-index="1"><img id="shot20i" class="media" src="assets/prep/06-court.jpg" alt=""></div>
+<div id="shot21" class="clip shot" data-start="40.54" data-duration="1.986" data-track-index="1"><img id="shot21i" class="media" src="assets/prep/03-nador.jpg" alt=""></div>
+<div id="shot22" class="clip shot" data-start="42.526" data-duration="1.397" data-track-index="1"><img id="shot22i" class="media" src="assets/prep/17-hole1.jpg" alt=""></div>
+<video id="shot23" class="clip media vshot" src="assets/prep/v-pothole-c.mp4" data-start="43.923" data-duration="1.347" data-media-start="0" data-track-index="1" muted playsinline></video>
+<div id="shot24" class="clip shot" data-start="45.27" data-duration="3.52" data-track-index="1"><img id="shot24i" class="media" src="assets/prep/04-gavel.jpg" alt=""></div>
+<div id="shot25" class="clip shot" data-start="48.79" data-duration="1.64" data-track-index="1"><img id="shot25i" class="media" src="assets/prep/06-court.jpg" alt=""></div>
+<div id="shot26" class="clip shot" data-start="50.43" data-duration="1.412" data-track-index="1"><img id="shot26i" class="media" src="assets/prep/20-wheel.jpg" alt=""></div>
+<div id="shot27" class="clip shot" data-start="51.842" data-duration="1.157" data-track-index="1"><img id="shot27i" class="media" src="assets/prep/px-flat.jpg" alt=""></div>
+<div id="shot28" class="clip shot" data-start="52.999" data-duration="2.351" data-track-index="1"><img id="shot28i" class="media" src="assets/prep/02-comments.jpg" alt=""></div>
+<div id="shot28dim" class="clip" data-start="52.999" data-duration="2.351" data-track-index="2" style="background:rgba(0,0,0,.55);z-index:5"></div>
+<div id="shot29" class="clip shot" data-start="55.35" data-duration="2.31" data-track-index="1"><img id="shot29i" class="media" src="assets/prep/18-hole2.jpg" alt=""></div>
+<div id="grad" class="clip" data-start="0" data-duration="57.66" data-track-index="3"></div>
+<div id="title" class="clip ovl" data-start="0" data-duration="2.5" data-track-index="3"><div class="title-in" id="titleIn">المونديال خلا <span class="y">الحفاري</span>!</div></div>
+<div id="lt" class="clip ovl" data-start="5.7" data-duration="2.5" data-track-index="4"><div class="lt-box" id="ltBox"><span class="lt-bar"></span>حسب هسبريس</div></div>
+<div id="lbl1" class="clip ovl" data-start="12.33" data-duration="2.28" data-track-index="4"><div class="place" id="lbl1In"><span class="pin"></span>المحمدية · بني يخلف</div></div>
+<div id="lbl2" class="clip ovl" data-start="41.917" data-duration="2.046" data-track-index="4"><div class="place" id="lbl2In"><span class="pin"></span>الناظور</div></div>
+<div id="cards" class="clip ovl" data-start="20.98" data-duration="7.04" data-track-index="5"><div class="cards"><div class="card" id="card0"><span class="k" style="background:#1F5FA8">وسط المدينة</span><span class="arr">←</span><span class="v">الجماعة</span></div><div class="card" id="card1"><span class="k" style="background:#1E6B45">الطريق الوطنية</span><span class="arr">←</span><span class="v">وزارة التجهيز</span></div><div class="card" id="card2"><span class="k" style="background:#C1272D">الأوطوروت</span><span class="arr">←</span><span class="v">شركة الطرق السيارة</span></div></div></div>
+<div id="counter" class="clip ovl" data-start="48.78" data-duration="1.63" data-track-index="5"><div class="cnt-wrap" id="cntWrap"><div class="cnt" id="cntNum">0</div><div class="cnt-u">درهم</div></div></div>
+<div id="sub00" class="clip sub" data-start="0" data-duration="1.81" data-track-index="6"><div class="sub-in" id="sub00t"><span class="b"><span>سكان</span> <span>المحمدية</span> <span>فاقو</span></span></div></div>
+<div id="sub01" class="clip sub" data-start="1.75" data-duration="1.99" data-track-index="6"><div class="sub-in" id="sub01t"><span class="b"><span>لقاو</span> <span>الطريق</span> <span>مقطعة</span> <span class="y">بالحفاري.</span></span></div></div>
+<div id="sub02" class="clip sub" data-start="3.99" data-duration="1.77" data-track-index="6"><div class="sub-in" id="sub02t"><span class="b"><span>والسبب؟</span> <span class="y">المونديال.</span></span></div></div>
+<div id="sub03" class="clip sub" data-start="5.7" data-duration="1.39" data-track-index="6"><div class="sub-in" id="sub03t"><span class="b"><span>هسبريس</span> <span>نشرات</span> <span>بلي</span></span></div></div>
+<div id="sub04" class="clip sub" data-start="7.03" data-duration="1.3" data-track-index="6"><div class="sub-in" id="sub04t"><span class="b"><span class="y">الكاميوات</span> <span>التقال</span> <span>ديال</span></span></div></div>
+<div id="sub05" class="clip sub" data-start="8.27" data-duration="1.01" data-track-index="6"><div class="sub-in" id="sub05t"><span class="b"><span>أوراش</span> <span>كاس</span> <span>العالم،</span></span></div></div>
+<div id="sub06" class="clip sub" data-start="9.22" data-duration="1.82" data-track-index="6"><div class="sub-in" id="sub06t"><span class="b"><span>حدا</span> <span>ملعب</span> <span>المنصورية،</span></span></div></div>
+<div id="sub07" class="clip sub" data-start="10.98" data-duration="1.41" data-track-index="6"><div class="sub-in" id="sub07t"><span class="b"><span>خلاو</span> <span class="y">الحفر</span> <span>ف</span> <span>طرقان</span></span></div></div>
+<div id="sub08" class="clip sub" data-start="12.33" data-duration="2.04" data-track-index="6"><div class="sub-in" id="sub08t"><span class="b"><span>المحمدية</span> <span>وبني</span> <span>يخلف.</span></span></div></div>
+<div id="sub09" class="clip sub" data-start="14.31" data-duration="1.726" data-track-index="6"><div class="sub-in" id="sub09t"><span class="b"><span>والسؤال:</span> <span>إلا</span> <span>خسرات</span> <span>ليك</span></span></div></div>
+<div id="sub10" class="clip sub" data-start="15.976" data-duration="1.146" data-track-index="6"><div class="sub-in" id="sub10t"><span class="b"><span>الطوموبيل</span> <span>ف</span> <span>حفرة،</span></span></div></div>
+<div id="sub11" class="clip sub" data-start="17.062" data-duration="2.068" data-track-index="6"><div class="sub-in" id="sub11t"><span class="b"><span>شكون</span> <span>اللي</span> <span>غادي</span> <span class="y">يخلص</span> <span>الإصلاح؟</span></span></div></div>
+<div id="sub12" class="clip sub" data-start="19.07" data-duration="2.02" data-track-index="6"><div class="sub-in" id="sub12t"><span class="b"><span>كل</span> <span>طريق</span> <span>عندها</span> <span class="y">مولاها.</span></span></div></div>
+<div id="sub16" class="clip sub" data-start="27.87" data-duration="1.74" data-track-index="6"><div class="sub-in" id="sub16t"><span class="b"><span>شنو</span> <span>دير؟</span> <span class="y">صور</span> <span>الحفرة</span></span></div></div>
+<div id="sub17" class="clip sub" data-start="29.55" data-duration="1.746" data-track-index="6"><div class="sub-in" id="sub17t"><span class="b"><span>والطوموبيل،</span> <span>وعيط</span> <span>للبوليس</span></span></div></div>
+<div id="sub18" class="clip sub" data-start="31.236" data-duration="2.254" data-track-index="6"><div class="sub-in" id="sub18t"><span class="b"><span>ولا</span> <span>الجدارمية</span> <span>يديرو</span> <span class="y">محضر.</span></span></div></div>
+<div id="sub19" class="clip sub" data-start="33.43" data-duration="1.61" data-track-index="6"><div class="sub-in" id="sub19t"><span class="b"><span>خلي</span> <span class="y">الشهود</span> <span>والدوفي،</span></span></div></div>
+<div id="sub20" class="clip sub" data-start="34.98" data-duration="2.25" data-track-index="6"><div class="sub-in" id="sub20t"><span class="b"><span>وما</span> <span>تصلحش</span> <span>حتى</span> <span>تجمع</span> <span class="y">الدليل.</span></span></div></div>
+<div id="sub21" class="clip sub" data-start="37.21" data-duration="1.26" data-track-index="6"><div class="sub-in" id="sub21t"><span class="b"><span>ومن</span> <span>بعد،</span> <span class="y">محامي</span></span></div></div>
+<div id="sub22" class="clip sub" data-start="38.44" data-duration="1.085" data-track-index="6"><div class="sub-in" id="sub22t"><span class="b"><span>يدخل</span> <span>ليك</span> <span>دعوى</span></span></div></div>
+<div id="sub23" class="clip sub" data-start="39.465" data-duration="1.175" data-track-index="6"><div class="sub-in" id="sub23t"><span class="b"><span>ف</span> <span>المحكمة</span> <span class="y">الإدارية.</span></span></div></div>
+<div id="sub24" class="clip sub" data-start="40.58" data-duration="2.046" data-track-index="6"><div class="sub-in" id="sub24t"><span class="b"><span>وكاينين</span> <span class="y">أحكام:</span> <span>ف</span> <span>الناظور،</span></span></div></div>
+<div id="sub25" class="clip sub" data-start="42.566" data-duration="1.457" data-track-index="6"><div class="sub-in" id="sub25t"><span class="b"><span>طاحت</span> <span>طوموبيل</span> <span>ف</span> <span>حفرة</span></span></div></div>
+<div id="sub26" class="clip sub" data-start="43.963" data-duration="1.177" data-track-index="6"><div class="sub-in" id="sub26t"><span class="b"><span>ف</span> <span>الطريق</span> <span>الوطنية،</span></span></div></div>
+<div id="sub27" class="clip sub" data-start="45.31" data-duration="1.43" data-track-index="6"><div class="sub-in" id="sub27t"><span class="b"><span>والمحكمة</span> <span>الإدارية</span> <span class="y">حكمات</span></span></div></div>
+<div id="sub28" class="clip sub" data-start="46.68" data-duration="2.21" data-track-index="6"><div class="sub-in" id="sub28t"><span class="b"><span>على</span> <span>وزارة</span> <span>التجهيز</span> <span>تخلص</span> <span>مولاها</span></span></div></div>
+<div id="sub30" class="clip sub" data-start="50.47" data-duration="1.472" data-track-index="6"><div class="sub-in" id="sub30t"><span class="b"><span>وانتا،</span> <span>واش</span> <span>عمرك</span> <span>خسرات</span></span></div></div>
+<div id="sub31" class="clip sub" data-start="51.882" data-duration="1.217" data-track-index="6"><div class="sub-in" id="sub31t"><span class="b"><span>ليك</span> <span>الطوموبيل</span> <span>ف</span> <span>حفرة؟</span></span></div></div>
+<div id="sub32" class="clip sub" data-start="53.039" data-duration="1.154" data-track-index="6"><div class="sub-in" id="sub32t"><span class="b"><span>كتب</span> <span>لينا</span> <span>ف</span> <span class="y">الكومنتير</span></span></div></div>
+<div id="sub33" class="clip sub" data-start="54.133" data-duration="1.317" data-track-index="6"><div class="sub-in" id="sub33t"><span class="b"><span>سمية</span> <span>المدينة،</span> <span>ونشوفو</span></span></div></div>
+<div id="sub34" class="clip sub" data-start="55.39" data-duration="1.76" data-track-index="6"><div class="sub-in" id="sub34t"><span class="b"><span>فين</span> <span>كاينين</span> <span>أكثر</span> <span class="y">الحفاري.</span></span></div></div>
+<div id="logo" class="clip" data-start="0" data-duration="57.66" data-track-index="10"><div class="logo-in"><svg style="width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<defs>
+<clipPath id="badgeClipW"><circle cx="300" cy="260" r="200"/></clipPath>
+</defs>
+<circle cx="300" cy="260" r="232" fill="#FFFFFF"/>
+<circle cx="300" cy="260" r="214" fill="#F5B700" stroke="#1A1A1A" stroke-width="14"/>
+<g clip-path="url(#badgeClipW)">
+<svg x="90" y="62" width="420" height="420" viewBox="190 120 700 700">
+<path d="M150 1080 C170 900 300 840 420 820 L660 820 C780 840 910 900 930 1080 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="14"/>
+<rect x="490" y="760" width="100" height="70" fill="#E5A97E"/>
+<circle cx="300" cy="580" r="46" fill="#E5A97E" stroke="#1A1A1A" stroke-width="14"/>
+<circle cx="780" cy="580" r="46" fill="#E5A97E" stroke="#1A1A1A" stroke-width="14"/>
+<ellipse cx="540" cy="580" rx="240" ry="250" fill="#E5A97E" stroke="#1A1A1A" stroke-width="14"/>
+<path d="M352 410 L728 410 L688 170 L392 170 Z" fill="#C1272D" stroke="#1A1A1A" stroke-width="14" stroke-linejoin="round"/>
+<ellipse cx="540" cy="170" rx="148" ry="26" fill="#9E1C22" stroke="#1A1A1A" stroke-width="14"/>
+<path d="M540 168 C600 160 680 190 700 250" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"/>
+<path d="M684 245 L716 245 L728 330 L672 330 Z" fill="#1A1A1A"/>
+<path d="M360 470 C400 440 450 432 480 448" fill="none" stroke="#1A1A1A" stroke-width="16" stroke-linecap="round"/>
+<path d="M600 456 C640 430 690 436 720 462" fill="none" stroke="#1A1A1A" stroke-width="16" stroke-linecap="round"/>
+<line x1="510" y1="560" x2="570" y2="560" stroke="#1A1A1A" stroke-width="14"/>
+<circle cx="440" cy="560" r="78" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="16"/>
+<circle cx="640" cy="560" r="78" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="16"/>
+<circle cx="458" cy="566" r="22" fill="#1A1A1A"/>
+<circle cx="658" cy="566" r="22" fill="#1A1A1A"/>
+<circle cx="466" cy="558" r="7" fill="#FFFFFF"/>
+<circle cx="666" cy="558" r="7" fill="#FFFFFF"/>
+<path d="M540 600 C520 650 525 680 556 676" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"/>
+<path d="M430 712 C470 680 520 690 540 706 C560 690 610 680 650 712 C620 740 570 736 540 722 C510 736 460 740 430 712 Z" fill="#3A2418" stroke="#1A1A1A" stroke-width="10" stroke-linejoin="round"/>
+<path d="M500 762 C530 778 570 776 596 756" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"/>
+</svg>
+</g>
+<circle cx="300" cy="260" r="214" fill="none" stroke="#1A1A1A" stroke-width="14"/>
+<rect x="70" y="430" width="460" height="110" rx="55" fill="#C1272D" stroke="#1A1A1A" stroke-width="12"/>
+<rect x="64" y="424" width="472" height="122" rx="61" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<text x="300" y="512" text-anchor="middle" font-family="Lalezar, sans-serif" font-size="82" fill="#FFFFFF">دكتور علاش</text>
+</svg>
+</div></div>
+<audio id="voice" src="output/voice_clean.wav" data-start="0" data-duration="57.16" data-track-index="7" data-volume="1"></audio>
+<audio id="sfx0" src="assets/sfx/syn-impact.wav" data-start="0.02" data-duration="1.3" data-track-index="8" data-volume="0.45"></audio>
+<audio id="sfx1" src="assets/sfx/syn-swoosh.wav" data-start="3.87" data-duration="0.35" data-track-index="9" data-volume="0.22"></audio>
+<audio id="sfx2" src="assets/sfx/syn-swoosh-soft.wav" data-start="14.19" data-duration="0.3" data-track-index="8" data-volume="0.15"></audio>
+<audio id="sfx3" src="assets/sfx/syn-swoosh-soft.wav" data-start="18.95" data-duration="0.3" data-track-index="9" data-volume="0.15"></audio>
+<audio id="sfx4" src="assets/sfx/syn-swoosh-soft.wav" data-start="40.46" data-duration="0.3" data-track-index="8" data-volume="0.15"></audio>
+<audio id="sfx5" src="assets/sfx/syn-shutter.wav" data-start="28.92" data-duration="0.22" data-track-index="9" data-volume="0.3"></audio>
+<audio id="sfx6" src="assets/sfx/syn-gavel.wav" data-start="46.36" data-duration="0.7" data-track-index="8" data-volume="0.3"></audio>
+<audio id="sfx7" src="assets/sfx/syn-pop.wav" data-start="48.91" data-duration="0.07" data-track-index="9" data-volume="0.3"></audio>
+<audio id="sfx8" src="assets/sfx/syn-notification.wav" data-start="53.039" data-duration="0.5" data-track-index="8" data-volume="0.2"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#shot00",{scale:1.0},{scale:1.05,duration:1.71,ease:"none"},0.0);
+tl.fromTo("#shot01i",{scale:1.09},{scale:1.0,duration:2.24,ease:"none"},1.71);
+tl.fromTo("#shot02",{scale:1.0},{scale:1.05,duration:1.71,ease:"none"},3.95);
+tl.fromTo("#shot02",{xPercent:100},{xPercent:0,duration:0.22,ease:"power3.out"},3.95);
+tl.to("#shot01",{xPercent:-35,duration:0.22,ease:"power3.out"},3.95);
+tl.fromTo("#shot03",{scale:1.0},{scale:1.05,duration:1.33,ease:"none"},5.66);
+tl.fromTo("#shot04",{scale:1.0},{scale:1.05,duration:2.19,ease:"none"},6.99);
+tl.fromTo("#shot05",{scale:1.0},{scale:1.05,duration:1.76,ease:"none"},9.18);
+tl.fromTo("#shot06i",{scale:1.0},{scale:1.09,duration:1.35,ease:"none"},10.94);
+tl.fromTo("#shot07i",{scale:1.09},{scale:1.0,duration:1.98,ease:"none"},12.29);
+tl.fromTo("#shot08i",{scale:1.0},{scale:1.09,duration:1.666,ease:"none"},14.27);
+tl.fromTo("#shot08",{xPercent:100},{xPercent:0,duration:0.22,ease:"power3.out"},14.27);
+tl.to("#shot07",{xPercent:-35,duration:0.22,ease:"power3.out"},14.27);
+tl.fromTo("#shot09i",{scale:1.09},{scale:1.0,duration:1.086,ease:"none"},15.936);
+tl.fromTo("#shot10i",{scale:1.0},{scale:1.09,duration:2.008,ease:"none"},17.022);
+tl.fromTo("#shot11",{scale:1.0},{scale:1.05,duration:1.96,ease:"none"},19.03);
+tl.fromTo("#shot11",{xPercent:100},{xPercent:0,duration:0.22,ease:"power3.out"},19.03);
+tl.to("#shot10",{xPercent:-35,duration:0.22,ease:"power3.out"},19.03);
+tl.fromTo("#shot12i",{scale:1.0},{scale:1.09,duration:1.96,ease:"none"},20.99);
+tl.fromTo("#shot13i",{scale:1.09},{scale:1.0,duration:2.44,ease:"none"},22.95);
+tl.fromTo("#shot14i",{scale:1.0},{scale:1.09,duration:2.44,ease:"none"},25.39);
+tl.fromTo("#shot15i",{scale:1.09},{scale:1.0,duration:1.68,ease:"none"},27.83);
+tl.fromTo("#shot16i",{scale:1.0},{scale:1.09,duration:3.88,ease:"none"},29.51);
+tl.fromTo("#shot17i",{scale:1.09},{scale:1.0,duration:1.55,ease:"none"},33.39);
+tl.fromTo("#shot18i",{scale:1.0},{scale:1.09,duration:2.23,ease:"none"},34.94);
+tl.fromTo("#shot19i",{scale:1.09},{scale:1.0,duration:2.255,ease:"none"},37.17);
+tl.fromTo("#shot20i",{scale:1.0},{scale:1.09,duration:1.115,ease:"none"},39.425);
+tl.fromTo("#shot21i",{scale:1.09},{scale:1.0,duration:1.986,ease:"none"},40.54);
+tl.fromTo("#shot21",{xPercent:100},{xPercent:0,duration:0.22,ease:"power3.out"},40.54);
+tl.to("#shot20",{xPercent:-35,duration:0.22,ease:"power3.out"},40.54);
+tl.fromTo("#shot22i",{scale:1.0},{scale:1.09,duration:1.397,ease:"none"},42.526);
+tl.fromTo("#shot23",{scale:1.0},{scale:1.05,duration:1.347,ease:"none"},43.923);
+tl.fromTo("#shot24i",{scale:1.0},{scale:1.09,duration:3.52,ease:"none"},45.27);
+tl.fromTo("#shot25i",{scale:1.09},{scale:1.0,duration:1.64,ease:"none"},48.79);
+tl.fromTo("#shot26i",{scale:1.0},{scale:1.09,duration:1.412,ease:"none"},50.43);
+tl.fromTo("#shot27i",{scale:1.09},{scale:1.0,duration:1.157,ease:"none"},51.842);
+tl.fromTo("#shot28i",{scale:1.0},{scale:1.09,duration:2.351,ease:"none"},52.999);
+tl.fromTo("#shot29i",{scale:1.09},{scale:1.0,duration:2.31,ease:"none"},55.35);
+tl.fromTo("#titleIn",{scale:1.12},{scale:1,duration:0.45,ease:"back.out(1.8)"},0);
+tl.to("#titleIn",{opacity:0,y:-30,duration:0.25,ease:"power2.in"},2.22);
+tl.fromTo("#ltBox",{xPercent:110},{xPercent:0,duration:0.35,ease:"power3.out"},5.7);
+tl.to("#ltBox",{xPercent:110,duration:0.3,ease:"power3.in"},7.85);
+tl.fromTo("#lbl1In",{y:-40,opacity:0},{y:0,opacity:1,duration:0.3,ease:"back.out(2)"},12.33);
+tl.to("#lbl1In",{opacity:0,duration:0.2},14.39);
+tl.fromTo("#lbl2In",{y:-40,opacity:0},{y:0,opacity:1,duration:0.3,ease:"back.out(2)"},41.917);
+tl.to("#lbl2In",{opacity:0,duration:0.2},43.743);
+tl.fromTo("#card0",{x:-80,opacity:0},{x:0,opacity:1,duration:0.32,ease:"back.out(1.6)"},21.03);
+tl.fromTo("#card1",{x:-80,opacity:0},{x:0,opacity:1,duration:0.32,ease:"back.out(1.6)"},22.99);
+tl.fromTo("#card2",{x:-80,opacity:0},{x:0,opacity:1,duration:0.32,ease:"back.out(1.6)"},25.43);
+tl.to(".card",{opacity:0,duration:0.2},27.8);
+(function(){ const o={v:0}; const el=document.getElementById("cntNum");
+  tl.fromTo("#cntWrap",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"back.out(2)"},48.78);
+  tl.to(o,{v:80000,duration:1.2,ease:"power2.out",onUpdate:()=>{el.textContent=String(Math.round(o.v)).replace(/\B(?=(\d{3})+(?!\d))/g,".");}},48.88);
+  tl.fromTo("#cntWrap",{scale:1},{scale:1.08,duration:0.12,yoyo:true,repeat:1,immediateRender:false},50.1);
+  tl.to("#cntWrap",{opacity:0,duration:0.18},50.21); })();
+tl.fromTo("#sub00t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},0);
+tl.fromTo("#sub01t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},1.75);
+tl.fromTo("#sub02t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},3.99);
+tl.fromTo("#sub03t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},5.7);
+tl.fromTo("#sub04t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},7.03);
+tl.fromTo("#sub05t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},8.27);
+tl.fromTo("#sub06t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},9.22);
+tl.fromTo("#sub07t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},10.98);
+tl.fromTo("#sub08t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},12.33);
+tl.fromTo("#sub09t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},14.31);
+tl.fromTo("#sub10t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},15.976);
+tl.fromTo("#sub11t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},17.062);
+tl.fromTo("#sub12t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},19.07);
+tl.fromTo("#sub16t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},27.87);
+tl.fromTo("#sub17t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},29.55);
+tl.fromTo("#sub18t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},31.236);
+tl.fromTo("#sub19t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},33.43);
+tl.fromTo("#sub20t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},34.98);
+tl.fromTo("#sub21t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},37.21);
+tl.fromTo("#sub22t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},38.44);
+tl.fromTo("#sub23t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},39.465);
+tl.fromTo("#sub24t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},40.58);
+tl.fromTo("#sub25t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},42.566);
+tl.fromTo("#sub26t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},43.963);
+tl.fromTo("#sub27t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},45.31);
+tl.fromTo("#sub28t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},46.68);
+tl.fromTo("#sub30t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},50.47);
+tl.fromTo("#sub31t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},51.882);
+tl.fromTo("#sub32t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},53.039);
+tl.fromTo("#sub33t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},54.133);
+tl.fromTo("#sub34t",{y:14,opacity:0},{y:0,opacity:1,duration:0.12,ease:"power2.out"},55.39);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

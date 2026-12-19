@@ -1,0 +1,27 @@
+CREDITS — فيديو الحفاري (hofar)
+
+== الصوت ==
+- التعليق الصوتي: ArabyVoice، voice ID 57e4df3d-1803-5cfb-9be6-84c9430275ea (توليد واحد).
+
+== اللقطات ديال المالك (من عند المالك) ==
+- assets/my_footage/01,02,03,04,05,06,07,08,09,10,11,12,15,16,17,18,20 + 22 (الفيديو): من عند المالك.
+- 22-mal3ab-hassan2-benslimane.mp4 فيه اللوغو ديال Le360 Sport، وخليناه كيبان كيف ما هو (ما تحيدش).
+- ما تستعملوش: 13 و14 (لوغوات رسمية، ممنوعين فالبرومبت)، 19 و21 (فيهم العلامة المائية ديال Vecteezy).
+
+== لقطات من برا (Pixabay) ==
+- px-trucks.mp4 → v-trucks (الكاميوات التقال)
+  المصدر: Pixabay | الرابط: https://pixabay.com/videos/id-225740/ | الكاتب: Ian5152 | الرخصة: Pixabay Content License (https://pixabay.com/service/license-summary/)
+- px-pothole-water.mp4 → v-pothole-a/b/c (الهوك والطريق الوطنية والختام)
+  المصدر: Pixabay | الرابط: https://pixabay.com/videos/id-381868/ | الكاتب: UJJALFOLK | الرخصة: Pixabay Content License (https://pixabay.com/service/license-summary/)
+- px-flat-tire.jpg → px-flat (ليك الطوموبيل ف حفرة؟)
+  المصدر: Pixabay | الرابط: https://pixabay.com/photos/car-accident-bike-tire-tires-car-5397633/ | الكاتب: Skica911 | الرخصة: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+== المؤثرات الصوتية ==
+- Openverse API تجرب (license_type=commercial, license=cc0,by) ولكن رجع 429 (rate-limit) بلا ما يوقف ~30 دقيقة، داكشي علاش تصاوبو المؤثرات كاملين محلياً:
+- syn-impact, syn-swoosh, syn-swoosh-soft, syn-pop, syn-shutter, syn-gavel, syn-notification: مصاوبين بـ Python/NumPy (sine + noise + filters)، src/ فـ assets/sfx/. ملكية المالك، بلا رخصة خارجية.
+
+== الخطوط ==
+- Lalezar, Tajawal, Alexandria: Google Fonts / SIL Open Font License 1.1 (عبر Fontsource).
+
+== اللوغو ==
+- dr3lach-watermark.svg من هاد الريبو (aminemekaoui32-maker/dr3lach-assets).
