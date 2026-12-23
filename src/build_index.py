@@ -106,11 +106,16 @@ for i,s in enumerate(S):
             for j,(n,a) in enumerate(it):
                 w,h=Image.open(f'assets/prep/logo-{n}.png').size; r=min(430/w,190/h); g+=f'<div id="{id}l{j}" class="tile lt" style="left:{[960,460,960,460][j]}px;top:{[235,235,525,525][j]}px"><img src="assets/prep/logo-{n}.png" alt="" style="width:{w*r:.0f}px;height:{h*r:.0f}px"></div>'
             clip(id,'shot brand',t,d,tr,f'<div class="grid"></div><div id="{id}g" class="lgroup">{g}</div><div id="{id}p" class="pct"><div class="pn" id="{id}n">5%</div><div class="pl">مقابل الخدمة</div></div>',z)
-            for j,(n,a) in enumerate(it): tw(f'#{id}l{j}',{'scale':.8,'opacity':0},{'scale':1,'opacity':1},.4,ftime(a,t),'back.out(1.6)')
+            for j,(n,a) in enumerate(it):
+                if j: tw(f'#{id}l{j}',{'scale':.8,'opacity':0},{'scale':1,'opacity':1},.4,ftime(a,t),'back.out(1.6)')
+            m=ftime('ليديك',t)-.55   # ONEE opens large and centred, then settles into the grid
+            tw(f'#{id}l0',{'x':-235,'y':85,'scale':1.45,'opacity':0},{'x':-235,'y':85,'scale':1.55,'opacity':1},.45,t,'power2.out'); J.append(f'tl.to("#{id}l0",{{scale:1.66,duration:{f(m-t-.45)},ease:"none"}},{f(t+.45)});tl.to("#{id}l0",{{x:0,y:0,scale:1,duration:.5,ease:"power3.inOut"}},{f(m)});')
+            J.append(f'tl.fromTo("#{id} .grid",{{x:0}},{{x:-46,duration:{f(d)},ease:"none"}},{f(t)});')
             q=ftime('خمسة ف المية',t); tw(f'#{id}g',{'x':0},{'x':250},.55,q-.45,'power3.inOut'); tw(f'#{id}p',{'scale':.7,'opacity':0},{'scale':1,'opacity':1},.45,q-.05,'back.out(1.7)')
             J.append(f'cnt("#{id}n",5,"","%",0.6,{f(q)});'); HIDE.append((q-.7,e))
         if src=='split':
             c=2*3.14159265*200; q=ftime('وأربعين',t)
+            J.append(f'tl.fromTo("#{id} .grid",{{x:0}},{{x:-46,duration:{f(d)},ease:"none"}},{f(t)});tl.fromTo("#{id} .donut",{{scale:.97}},{{scale:1.04,duration:{f(d)},ease:"none"}},{f(t)});')
             clip(id,'shot brand',t,d,tr,f'<div class="grid"></div><svg class="donut" viewBox="0 0 520 520"><circle cx="260" cy="260" r="200" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="84"/><circle id="{id}a" cx="260" cy="260" r="200" fill="none" stroke="#F5B700" stroke-width="84" stroke-dasharray="{.6*c-5:.1f} {c:.1f}" stroke-dashoffset="{.6*c-5:.1f}" transform="rotate(-90 260 260)"/><circle id="{id}b" cx="260" cy="260" r="200" fill="none" stroke="#D8343B" stroke-width="84" stroke-dasharray="{.4*c-5:.1f} {c:.1f}" stroke-dashoffset="{.4*c-5:.1f}" transform="rotate(126 260 260)"/></svg><div id="{id}y" class="dl" style="top:200px"><span class="dn y" id="{id}n1">60%</span><span class="dt">الإذاعة والتلفزة<br>SNRT</span></div><div id="{id}z" class="dl" style="top:520px"><span class="dn r" id="{id}n2">40%</span><span class="dt">صندوق النهوض بالمشهد<br>السمعي البصري</span></div>',z)
             tw(f'#{id}a',{'strokeDashoffset':.6*c-5},{'strokeDashoffset':0},1.1,t+.15,'power2.inOut'); tw(f'#{id}b',{'strokeDashoffset':.4*c-5},{'strokeDashoffset':0},1.0,q,'power2.inOut')
             tw(f'#{id}y',{'x':80,'opacity':0},{'x':0,'opacity':1},.5,t+.2); tw(f'#{id}z',{'x':80,'opacity':0},{'x':0,'opacity':1},.5,q); J.append(f'cnt("#{id}n1",60,"","%",1,{f(t+.2)});cnt("#{id}n2",40,"","%",.9,{f(q)});'); HIDE.append((t,e))

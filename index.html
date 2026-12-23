@@ -12,7 +12,7 @@ body{font-family:"Changa";font-weight:700}em{font-style:normal;color:#F5B700}
 .ovl{z-index:200;pointer-events:none}.grade{z-index:150;background:linear-gradient(to bottom,rgba(10,14,24,.34) 0,rgba(10,14,24,0) 22%,rgba(10,14,24,0) 55%,rgba(8,10,18,.62) 100%)}
 .card{position:absolute;overflow:hidden;border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.55);background:#fff}.pan{position:absolute;left:0;top:0;transform-origin:0 0}
 .hl{position:absolute;background:rgba(245,183,0,.38);mix-blend-mode:multiply;transform-origin:100% 50%}
-.brand{background:radial-gradient(circle at 50% 38%,#263049 0,#141a29 62%,#0d111c 100%)}.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.075) 2px,transparent 2.5px);background-size:46px 46px}
+.brand{background:radial-gradient(circle at 50% 38%,#263049 0,#141a29 62%,#0d111c 100%)}.grid{position:absolute;left:0;top:0;width:1980px;height:1080px;background-image:radial-gradient(rgba(255,255,255,.075) 2px,transparent 2.5px);background-size:46px 46px}
 .tile{position:absolute;background:#fff;border-radius:30px;box-shadow:0 26px 70px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center}.lt{width:470px;height:260px}.lgroup{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .pct{position:absolute;left:150px;top:315px;width:480px;height:400px;text-align:center;direction:rtl}.pn{font-weight:900;font-size:230px;line-height:1.15;color:#F5B700;direction:ltr}.pl{font-weight:700;font-size:58px;color:#fff;line-height:1.3}
 .brandy{background:#F5B700}.rays{position:absolute;left:-600px;top:-1000px;width:3100px;height:3100px;background:repeating-conic-gradient(rgba(255,255,255,.17) 0 9deg,transparent 9deg 18deg);border-radius:50%}
@@ -368,10 +368,12 @@ tl.fromTo("#s28",{"scale": 1.0},{...{"scale": 1.045},duration:2.581,ease:"none"}
 tl.fromTo("#s28",{"opacity": 0},{...{"opacity": 1},duration:0.320,ease:"sine.inOut"},89.159);
 tl.fromTo("#s29i",{"scale": 1.03, "x": -14},{...{"scale": 1.1, "x": 14},duration:2.831,ease:"none"},91.740);
 tl.fromTo("#s30",{xPercent:-100},{xPercent:0,duration:.34,ease:"power3.out"},94.171);tl.to("#s29",{xPercent:30,duration:.34,ease:"power3.out"},94.171);
-tl.fromTo("#s31l0",{"scale": 0.8, "opacity": 0},{...{"scale": 1, "opacity": 1},duration:0.400,ease:"back.out(1.6)"},96.671);
 tl.fromTo("#s31l1",{"scale": 0.8, "opacity": 0},{...{"scale": 1, "opacity": 1},duration:0.400,ease:"back.out(1.6)"},100.612);
 tl.fromTo("#s31l2",{"scale": 0.8, "opacity": 0},{...{"scale": 1, "opacity": 1},duration:0.400,ease:"back.out(1.6)"},101.192);
 tl.fromTo("#s31l3",{"scale": 0.8, "opacity": 0},{...{"scale": 1, "opacity": 1},duration:0.400,ease:"back.out(1.6)"},101.672);
+tl.fromTo("#s31l0",{"x": -235, "y": 85, "scale": 1.45, "opacity": 0},{...{"x": -235, "y": 85, "scale": 1.55, "opacity": 1},duration:0.450,ease:"power2.out"},96.671);
+tl.to("#s31l0",{scale:1.66,duration:2.941,ease:"none"},97.121);tl.to("#s31l0",{x:0,y:0,scale:1,duration:.5,ease:"power3.inOut"},100.062);
+tl.fromTo("#s31 .grid",{x:0},{x:-46,duration:10.502,ease:"none"},96.671);
 tl.fromTo("#s31g",{"x": 0},{...{"x": 250},duration:0.550,ease:"power3.inOut"},103.042);
 tl.fromTo("#s31p",{"scale": 0.7, "opacity": 0},{...{"scale": 1, "opacity": 1},duration:0.450,ease:"back.out(1.7)"},103.442);
 cnt("#s31n",5,"","%",0.6,103.492);
@@ -409,6 +411,7 @@ tl.fromTo("#s43b",{"scale": 1.05},{...{"scale": 1.12},duration:3.441,ease:"none"
 tl.fromTo("#s43c",{"y": 26, "scale": 0.97},{...{"y": 0, "scale": 1},duration:0.550,ease:"power3.out"},137.327);
 tl.fromTo("#s43i",{"x": 0, "y": 0, "scale": 1.0},{...{"x": -248.0, "y": 0, "scale": 1.4},duration:1.300,ease:"power2.inOut"},137.577);
 tl.fromTo("#s43",{"opacity": 0},{...{"opacity": 1},duration:0.320,ease:"sine.inOut"},137.327);
+tl.fromTo("#s44 .grid",{x:0},{x:-46,duration:9.362,ease:"none"},140.368);tl.fromTo("#s44 .donut",{scale:.97},{scale:1.04,duration:9.362,ease:"none"},140.368);
 tl.fromTo("#s44a",{"strokeDashoffset": 748.982236},{...{"strokeDashoffset": 0},duration:1.100,ease:"power2.inOut"},140.518);
 tl.fromTo("#s44b",{"strokeDashoffset": 497.654824},{...{"strokeDashoffset": 0},duration:1.000,ease:"power2.inOut"},145.069);
 tl.fromTo("#s44y",{"x": 80, "opacity": 0},{...{"x": 0, "opacity": 1},duration:0.500,ease:"power3.out"},140.568);
