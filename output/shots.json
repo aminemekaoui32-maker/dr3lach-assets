@@ -1,0 +1,583 @@
+[
+{
+"i": 0,
+"t": 0,
+"end": 1.7,
+"kind": "vid",
+"src": "tv-retro"
+},
+{
+"i": 1,
+"t": 1.7,
+"end": 3.041,
+"kind": "vid",
+"src": "bulbs-on"
+},
+{
+"i": 2,
+"t": 3.041,
+"end": 5.261,
+"kind": "vid",
+"src": "tv-static"
+},
+{
+"i": 3,
+"t": 5.261,
+"end": 8.062,
+"kind": "img",
+"src": "empty-room"
+},
+{
+"i": 4,
+"t": 8.062,
+"end": 12.083,
+"kind": "card",
+"src": "bill-2012"
+},
+{
+"i": 5,
+"t": 12.083,
+"end": 14.684,
+"kind": "vid",
+"src": "coins"
+},
+{
+"i": 6,
+"t": 14.684,
+"end": 17.465,
+"kind": "scene",
+"src": "intro"
+},
+{
+"i": 7,
+"t": 17.465,
+"end": 21.506,
+"kind": "img",
+"src": "studio-cam"
+},
+{
+"i": 8,
+"t": 21.506,
+"end": 24.387,
+"kind": "vid",
+"src": "phone-touch"
+},
+{
+"i": 9,
+"t": 24.387,
+"end": 26.647,
+"kind": "card",
+"src": "bill-2012"
+},
+{
+"i": 10,
+"t": 26.647,
+"end": 29.468,
+"kind": "card",
+"src": "bill-line"
+},
+{
+"i": 11,
+"t": 29.468,
+"end": 31.468,
+"kind": "vid",
+"src": "calc-desk"
+},
+{
+"i": 12,
+"t": 31.468,
+"end": 35.39,
+"kind": "vid",
+"src": "phone-yellow"
+},
+{
+"i": 13,
+"t": 35.39,
+"end": 37.64,
+"kind": "logo",
+"src": "logo-2m"
+},
+{
+"i": 14,
+"t": 37.64,
+"end": 40.582,
+"kind": "img",
+"src": "folder-calc"
+},
+{
+"i": 15,
+"t": 40.582,
+"end": 42.063,
+"kind": "img",
+"src": "archive-aisle"
+},
+{
+"i": 16,
+"t": 42.063,
+"end": 44.224,
+"kind": "vid",
+"src": "clock"
+},
+{
+"i": 17,
+"t": 44.224,
+"end": 47.186,
+"kind": "card",
+"src": "jarida"
+},
+{
+"i": 18,
+"t": 47.186,
+"end": 50.067,
+"kind": "img",
+"src": "archive-paper"
+},
+{
+"i": 19,
+"t": 50.067,
+"end": 55.13,
+"kind": "vid",
+"src": "archive-shelf"
+},
+{
+"i": 20,
+"t": 55.13,
+"end": 58.532,
+"kind": "img",
+"src": "tv-room"
+},
+{
+"i": 21,
+"t": 58.532,
+"end": 59.953,
+"kind": "img",
+"src": "remote"
+},
+{
+"i": 22,
+"t": 59.953,
+"end": 62.395,
+"kind": "img",
+"src": "rabat"
+},
+{
+"i": 23,
+"t": 62.395,
+"end": 64.136,
+"kind": "vid",
+"src": "tv-man-night"
+},
+{
+"i": 24,
+"t": 64.136,
+"end": 66.517,
+"kind": "img",
+"src": "meters-wall"
+},
+{
+"i": 25,
+"t": 66.517,
+"end": 68.648,
+"kind": "img",
+"src": "breaker"
+},
+{
+"i": 26,
+"t": 68.648,
+"end": 72.67,
+"kind": "vid",
+"src": "calculator"
+},
+{
+"i": 27,
+"t": 72.67,
+"end": 89.159,
+"kind": "scene",
+"src": "table"
+},
+{
+"i": 28,
+"t": 89.159,
+"end": 91.74,
+"kind": "vid",
+"src": "pylon-red"
+},
+{
+"i": 29,
+"t": 91.74,
+"end": 94.171,
+"kind": "img",
+"src": "tv-legs"
+},
+{
+"i": 30,
+"t": 94.171,
+"end": 96.671,
+"kind": "vid",
+"src": "calc-desk"
+},
+{
+"i": 31,
+"t": 96.671,
+"end": 106.773,
+"kind": "scene",
+"src": "logos"
+},
+{
+"i": 32,
+"t": 106.773,
+"end": 110.593,
+"kind": "card",
+"src": "majlis"
+},
+{
+"i": 33,
+"t": 110.593,
+"end": 113.794,
+"kind": "vid",
+"src": "files-fingers"
+},
+{
+"i": 34,
+"t": 113.794,
+"end": 117.614,
+"kind": "logo",
+"src": "logo-onee"
+},
+{
+"i": 35,
+"t": 117.614,
+"end": 119.454,
+"kind": "vid",
+"src": "coins"
+},
+{
+"i": 36,
+"t": 119.454,
+"end": 122.395,
+"kind": "vid",
+"src": "archive-shelf"
+},
+{
+"i": 37,
+"t": 122.395,
+"end": 126.935,
+"kind": "vid",
+"src": "typing"
+},
+{
+"i": 38,
+"t": 126.935,
+"end": 128.255,
+"kind": "vid",
+"src": "pylon-low"
+},
+{
+"i": 39,
+"t": 128.255,
+"end": 129.936,
+"kind": "img",
+"src": "meters-white"
+},
+{
+"i": 40,
+"t": 129.936,
+"end": 132.786,
+"kind": "card",
+"src": "majlis"
+},
+{
+"i": 41,
+"t": 132.786,
+"end": 134.446,
+"kind": "vid",
+"src": "coins"
+},
+{
+"i": 42,
+"t": 134.446,
+"end": 137.327,
+"kind": "logo",
+"src": "logo-2m"
+},
+{
+"i": 43,
+"t": 137.327,
+"end": 140.368,
+"kind": "card",
+"src": "jarida"
+},
+{
+"i": 44,
+"t": 140.368,
+"end": 149.33,
+"kind": "scene",
+"src": "split"
+},
+{
+"i": 45,
+"t": 149.33,
+"end": 153.891,
+"kind": "card",
+"src": "othmani"
+},
+{
+"i": 46,
+"t": 153.891,
+"end": 156.472,
+"kind": "logo",
+"src": "logo-2m"
+},
+{
+"i": 47,
+"t": 156.472,
+"end": 159.613,
+"kind": "card",
+"src": "plf"
+},
+{
+"i": 48,
+"t": 159.613,
+"end": 161.793,
+"kind": "card",
+"src": "snrt-building"
+},
+{
+"i": 49,
+"t": 161.793,
+"end": 165.814,
+"kind": "logo",
+"src": "logo-snrt"
+},
+{
+"i": 50,
+"t": 165.814,
+"end": 167.935,
+"kind": "vid",
+"src": "coins"
+},
+{
+"i": 51,
+"t": 167.935,
+"end": 169.255,
+"kind": "vid",
+"src": "jemaa"
+},
+{
+"i": 52,
+"t": 169.255,
+"end": 170.655,
+"kind": "card",
+"src": "bill-line"
+},
+{
+"i": 53,
+"t": 170.655,
+"end": 172.556,
+"kind": "vid",
+"src": "chefchaouen"
+},
+{
+"i": 54,
+"t": 172.556,
+"end": 174.386,
+"kind": "card",
+"src": "bill-2012"
+},
+{
+"i": 55,
+"t": 174.386,
+"end": 176.727,
+"kind": "card",
+"src": "benkirane"
+},
+{
+"i": 56,
+"t": 176.727,
+"end": 179.128,
+"kind": "card",
+"src": "khalfi"
+},
+{
+"i": 57,
+"t": 179.128,
+"end": 181.889,
+"kind": "vid",
+"src": "medina"
+},
+{
+"i": 58,
+"t": 181.889,
+"end": 183.77,
+"kind": "card",
+"src": "othmani"
+},
+{
+"i": 59,
+"t": 183.77,
+"end": 186.431,
+"kind": "vid",
+"src": "casa-skyline"
+},
+{
+"i": 60,
+"t": 186.431,
+"end": 190.333,
+"kind": "vid",
+"src": "pylon-inside"
+},
+{
+"i": 61,
+"t": 190.333,
+"end": 193.875,
+"kind": "vid",
+"src": "bulbs"
+},
+{
+"i": 62,
+"t": 193.875,
+"end": 196.476,
+"kind": "card",
+"src": "bill-2012"
+},
+{
+"i": 63,
+"t": 196.476,
+"end": 199.337,
+"kind": "card",
+"src": "bill-line"
+},
+{
+"i": 64,
+"t": 199.337,
+"end": 201.538,
+"kind": "vid",
+"src": "pylons-sunset"
+},
+{
+"i": 65,
+"t": 201.538,
+"end": 203.659,
+"kind": "vid",
+"src": "engineers"
+},
+{
+"i": 66,
+"t": 203.659,
+"end": 205.2,
+"kind": "img",
+"src": "empty-room"
+},
+{
+"i": 67,
+"t": 205.2,
+"end": 207.401,
+"kind": "vid",
+"src": "bills-stress"
+},
+{
+"i": 68,
+"t": 207.401,
+"end": 209.862,
+"kind": "img",
+"src": "binders"
+},
+{
+"i": 69,
+"t": 209.862,
+"end": 212.503,
+"kind": "img",
+"src": "meter-dark"
+},
+{
+"i": 70,
+"t": 212.503,
+"end": 214.444,
+"kind": "img",
+"src": "archive-paper"
+},
+{
+"i": 71,
+"t": 214.444,
+"end": 216.745,
+"kind": "img",
+"src": "meters-wall"
+},
+{
+"i": 72,
+"t": 216.745,
+"end": 218.325,
+"kind": "vid",
+"src": "village-ma"
+},
+{
+"i": 73,
+"t": 218.325,
+"end": 220.126,
+"kind": "img",
+"src": "kasbah-night"
+},
+{
+"i": 74,
+"t": 220.126,
+"end": 222.887,
+"kind": "vid",
+"src": "files-fingers"
+},
+{
+"i": 75,
+"t": 222.887,
+"end": 224.628,
+"kind": "img",
+"src": "moroccan-salon"
+},
+{
+"i": 76,
+"t": 224.628,
+"end": 226.029,
+"kind": "img",
+"src": "salon-dark"
+},
+{
+"i": 77,
+"t": 226.029,
+"end": 229.0,
+"kind": "img",
+"src": "folders-red"
+},
+{
+"i": 78,
+"t": 229.0,
+"end": 231.024,
+"kind": "vid",
+"src": "control-room"
+},
+{
+"i": 79,
+"t": 231.024,
+"end": 232.927,
+"kind": "img",
+"src": "tv-red"
+},
+{
+"i": 80,
+"t": 232.927,
+"end": 235.33,
+"kind": "vid",
+"src": "phone-hand"
+},
+{
+"i": 81,
+"t": 235.33,
+"end": 237.814,
+"kind": "vid",
+"src": "tv-static"
+},
+{
+"i": 82,
+"t": 237.814,
+"end": 242.5,
+"kind": "scene",
+"src": "outro"
+}
+]

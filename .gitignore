@@ -1,0 +1,14 @@
+.env
+*.env
+node_modules/
+.hyperframes/
+__pycache__/
+# raw downloads (re-fetch: src/search.py + src/fetch_footage.py)
+assets/footage/raw/
+# trial fonts: licence forbids redistribution, and the video does not use them
+assets/fonts/*Trial*
+assets/fonts/*.otf
+# rebuildable
+output/tv_tax_render.mp4
+output/mix.wav
+output/work-*/
