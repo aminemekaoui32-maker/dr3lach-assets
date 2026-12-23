@@ -12,9 +12,7 @@ for f,d,k in M:
     o+=['',f'assets/my_images/{f}',f'  شنو فيها: {d}']+[f"  {int(s['t'])//60}:{s['t']%60:04.1f}  «{say(s)}»" for s in S if s['src'] in k]
 open('output/my_images.txt','w').write('\n'.join(o)+'\n')
 cr={c['file'].split('/')[-1].rsplit('.',1)[0]:c for c in json.load(open('assets/footage/credits.json'))}
-c=['CREDITS: tv_tax.mp4','='*50,'','VOICE','  Google Gemini TTS (gemini-3.8-flash-tts), voice Mako','','MUSIC',
-'  "Deliberate Thought" Kevin MacLeod (incompetech.com)','  Licensed under Creative Commons: By Attribution 4.0 http://creativecommons.org/licenses/by/4.0/','  https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3','  >>> خاص هاد السطرين يكونو فالوصف ديال الفيديو فيوتوب','',
-'SOUND EFFECTS','  impact: "Deep Cinematic Impact" by MeijstroAudio, CC BY 4.0, https://freesound.org/people/MeijstroAudio/sounds/377303 (خاص الذكر فالوصف)','  whoosh: qubodup, CC0, https://freesound.org/people/qubodup/sounds/60026','  notification + highlight tone: synthesized for the channel (no third-party rights)','','FONTS','  Changa, SIL Open Font License 1.1 (provided by owner)','','FOOTAGE (Pixabay Content License, https://pixabay.com/service/license-summary/)']
+c=['CREDITS: tv_tax.mp4, tv_tax_reel.mp4','='*50,'','VOICE','  Google Gemini TTS (gemini-3.8-flash-tts), voice Mako','','MUSIC / SOUND EFFECTS','  none: tv_tax.mp4 and tv_tax_reel.mp4 contain the voice over only','','FONTS','  Changa, SIL Open Font License 1.1 (provided by owner)','','FOOTAGE (Pixabay Content License, https://pixabay.com/service/license-summary/)']
 for n in sorted(used):
     if n in cr: c.append(f"  {n}: {cr[n]['page']} by {cr[n]['user']}")
 c+=['','IMAGES FROM THE OWNER (من عند المالك)']+[f'  assets/my_images/{f}' for f,_,_ in M]+['','LOGO / CHARACTER','  dr3lach-assets (channel own assets)']

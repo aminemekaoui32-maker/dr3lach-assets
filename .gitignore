@@ -12,3 +12,5 @@ assets/fonts/*.otf
 output/tv_tax_render.mp4
 output/mix.wav
 output/work-*/
+output/reel_render.mp4
+output/reel_cut.wav
