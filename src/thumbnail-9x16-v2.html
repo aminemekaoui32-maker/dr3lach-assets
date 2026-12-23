@@ -1,0 +1,27 @@
+<!doctype html><html lang="ar"><meta charset="utf-8"><style>
+@font-face{font-family:Changa;font-weight:900;src:url(../assets/fonts/Changa_Black.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:Changa;font-weight:900;background:#fbfaf6}
+.z{position:absolute;overflow:hidden;background:#fbfaf6}.z img{position:absolute}
+.shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 68%,transparent 40%,rgba(30,20,0,.38))}
+.hl{position:absolute;left:36px;width:1060px;background:#ffe100;mix-blend-mode:multiply}
+.top{position:absolute;left:0;top:0;width:100%;height:830px;background:#0a0a0a;clip-path:polygon(0 0,100% 0,100% 93%,0 100%)}
+.t{position:absolute;left:0;width:100%;text-align:center;direction:rtl;white-space:nowrap}
+.a{top:46px;left:90px;width:900px;height:340px;line-height:300px;font-size:262px;background:#e3000f;color:#fff;border-radius:18px;transform:rotate(-2.5deg)}
+.b{top:414px;font-size:142px;line-height:180px;color:#fff}.c{top:558px;font-size:186px;line-height:240px;color:#ffe100}
+.name{left:24px;top:1240px;width:1090px;height:180px;border:10px solid #e3000f;border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.5);background:#ffe100}
+.price{left:44px;top:1454px;width:430px;height:430px;border-radius:50%;border:16px solid #e3000f;box-shadow:0 0 0 8px #fff,0 22px 54px rgba(0,0,0,.6);background:#ffe100}.dh{position:absolute;left:0;width:100%;top:250px;text-align:center;font-size:92px;line-height:110px;color:#e3000f}
+svg{position:absolute;left:0;top:0;overflow:visible}
+</style><body>
+<div class="z" style="inset:0;background:none"><img id="bg" src="../assets/prep/bill-enhanced.png"></div><div class="hl" id="hl"></div><div class="shade"></div>
+<div class="top"></div>
+<div class="t a">كتخلص</div><div class="t b">واخا ما عندكش</div><div class="t c">تلفازة</div>
+<div class="z name"><img id="n" src="../assets/prep/bill-zoom.png"></div>
+<div class="z price"><img id="p" src="../assets/prep/bill-zoom.png"><div class="dh">درهم</div></div>
+<svg width="1080" height="1920" fill="none" stroke-linecap="round" stroke-linejoin="round"><g id="ar"><path d="M905 1480C925 1640 800 1720 560 1690M660 1590L545 1688L640 1802"/></g></svg>
+<script>
+// place(img, source x/y that must land at screen x/y inside its box, scale) - coordinates are px of the original photo
+const pl=(id,sx,sy,x,y,k,w=527)=>{const e=document.getElementById(id);e.style.width=w*k+'px';e.style.left=x-sx*k+'px';e.style.top=y-sy*k+'px'};
+pl('bg',150,180,0,720,2.865); pl('n',527-150,310-290,1056,78,5.85,377); pl('p',192-150,314-290,199,168,9.6,377);
+hl.style.top=720+(298-180)*2.865+'px'; hl.style.height=28*2.865+'px';
+const g=document.getElementById('ar').firstChild; g.setAttribute('stroke','#0a0a0a');g.setAttribute('stroke-width',58);const h=g.cloneNode();h.setAttribute('stroke','#ffe100');h.setAttribute('stroke-width',34);g.after(h);
+</script></body></html>
